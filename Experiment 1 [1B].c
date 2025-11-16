@@ -1,7 +1,7 @@
-// Name: Ashaz Shakir Patel
-// UIN : 251M003
-// Class: FE Mechanical
-// Div: F
+// Name: DEVENDRA PISE
+// UIN : 251A013
+// Class: FE AIDS
+// Div: A
 
 #include <stdio.h>
 
