@@ -1,18 +1,18 @@
 /*
-Name: Ashaz Shakir Patel
-UIN: 251M003
-Class: FE Mechanical
-Div: F
+Name: DEVENDRA PISE
+UIN: 251A007
+Class: FE AIDS
+Div: A
 */
 
 #include <stdio.h>
 
 int main() {
-    printf("Your name is Ashaz Shakir Patel\n");
+    printf("Your name is DEVENDRA\n");
     printf("Age: 18 yrs\n");
-    printf("Class: FE Mechanical\n");
-    printf("Division: F\n");
-    printf("UIN: 251M003\n");
+    printf("Class: FE AIDS\n");
+    printf("Division: A\n");
+    printf("UIN: 251A007\n");
 
     return 0;
 }
